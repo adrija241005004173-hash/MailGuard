@@ -1,0 +1,78 @@
+
+<div class="mg-card">
+
+    <div class="mg-section-title">
+        Analysis Report
+    </div>
+
+    <div class="mg-section-description">
+        Your message has been analyzed by the MailGuard ML model.
+    </div>
+
+    <!-- Prediction Result -->
+
+    <div class="mg-result __STATUS_CLASS__">
+
+        <div class="mg-result-icon">
+            __STATUS_ICON__
+        </div>
+
+        <h2>__STATUS_TITLE__</h2>
+
+        <p>__STATUS_MESSAGE__</p>
+
+    </div>
+
+    <!-- Probability Section -->
+
+    <div class="mg-section-title">
+        Prediction Probabilities
+    </div>
+
+    <div class="mg-probability-grid">
+
+        <!-- Spam Probability -->
+
+        <div class="mg-probability">
+
+            <div class="mg-probability-label">
+                SPAM PROBABILITY
+            </div>
+
+            <div class="mg-probability-value">
+                __SPAM_PROBABILITY__%
+            </div>
+
+            <div class="mg-progress-track">
+                <div
+                    class="mg-progress-fill spam"
+                    style="width: calc(__SPAM_WIDTH__ * 1%);">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Ham Probability -->
+
+        <div class="mg-probability">
+
+            <div class="mg-probability-label">
+                HAM PROBABILITY
+            </div>
+
+            <div class="mg-probability-value">
+                __HAM_PROBABILITY__%
+            </div>
+
+            <div class="mg-progress-track">
+                <div
+                    class="mg-progress-fill ham"
+                    style="width: calc(__HAM_WIDTH__ * 1%);">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
