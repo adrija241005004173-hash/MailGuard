@@ -56,47 +56,6 @@ MailGuard/
 └── .gitignore
 ```
 
-## ⚙️ Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd MailGuard
-```
-
-### 2. Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-Activate it:
-
-Windows:
-```bash
-venv\Scripts\activate
-```
-
-Mac/Linux:
-```bash
-source venv/bin/activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the application
-
-```bash
-streamlit run app.py
-```
-
-The application will open in your browser.
-
 ## 📊 Model Information
 
 The application uses a Logistic Regression classifier with Bag of Words text representation.
@@ -107,6 +66,3 @@ The trained model and vectorizer are combined into a Scikit-learn Pipeline and s
 
 MailGuard is an educational machine learning project. Its predictions are estimates and should not be treated as a guarantee that a message is safe or malicious.
 
-## 👩‍💻 Author
-
-Developed as a Machine Learning mini project.
